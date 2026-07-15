@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Systems Assignment Summary</title>
+</head>
+<body>
+
+<h1>Systems Assignment Summary</h1>
+
+<h2>Overview</h2>
+<p>
+This project implements a reliable media transport protocol over an unreliable UDP network.
+The sender transmits the current frame along with controlled redundancy to improve reliability.
+The receiver filters duplicate frames before forwarding them to the player, reducing deadline misses
+while keeping bandwidth usage within the required limit.
+</p>
+
+<h2>Protocol</h2>
+<ul>
+    <li>UDP-based communication</li>
+    <li>Redundant frame transmission</li>
+    <li>Duplicate suppression at the receiver</li>
+    <li>Low-latency forwarding</li>
+</ul>
+
+<h2>Results</h2>
+<ul>
+    <li>Chosen grading delay: <b>60 ms</b></li>
+    <li>Bandwidth overhead: <b>1.55×</b></li>
+    <li>Deadline misses: <b>0.27%</b> (Profile A)</li>
+</ul>
+
+</body>
+</html>
